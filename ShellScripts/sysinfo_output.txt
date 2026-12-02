@@ -1,0 +1,23 @@
+==========================================
+       SYSTEM INFORMATION REPORT
+==========================================
+Name: Rishik Singh
+Roll Number: 2601410031
+Date: Wed Dec  2 06:43:40 PM UTC 2026
+
+---------- CPU INFORMATION ----------
+CPU(s):                                  2
+Model name:                              Intel(R) Xeon(R) CPU @ 2.20GHz
+
+---------- MEMORY INFORMATION ----------
+Total Memory: 7.8Gi
+Used Memory: 723Mi
+
+---------- TOP 3 CPU PROCESSES ----------
+    PID COMMAND         %CPU
+    675 containerd       0.1
+  11487 bash             0.1
+  11156 bash             0.0
+
+Report generated successfully.
+==========================================
