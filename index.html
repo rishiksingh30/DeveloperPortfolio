@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Rishik Singh, BTech CSE Cybersecurity student.">
+    <title>Rishik Singh | Cybersecurity Student</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0b1120;
+            color: #e5e7eb;
+            line-height: 1.7;
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            background: #111827;
+            padding: 16px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 10;
+        }
+
+        .logo {
+            color: #38bdf8;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: #e5e7eb;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        section {
+            padding: 75px 10%;
+        }
+
+        .hero {
+            min-height: 75vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .hero h1 {
+            font-size: clamp(36px, 6vw, 58px);
+            margin: 12px 0;
+        }
+
+        .hero h1 span {
+            color: #38bdf8;
+        }
+
+        .hero p {
+            max-width: 650px;
+            color: #aab6c5;
+        }
+
+        .tag {
+            color: #38bdf8;
+            font-weight: bold;
+        }
+
+        .btn {
+            display: inline-block;
+            margin: 22px 10px 0 0;
+            padding: 10px 20px;
+            background: #0284c7;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+
+        .btn.secondary {
+            background: transparent;
+            border: 1px solid #38bdf8;
+        }
+
+        h2 {
+            color: #38bdf8;
+            margin-bottom: 20px;
+            font-size: 30px;
+        }
+
+        .muted {
+            color: #aab6c5;
+        }
+
+        .skills, .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 18px;
+        }
+
+        .card {
+            background: #172235;
+            border: 1px solid #26364d;
+            padding: 22px;
+            border-radius: 10px;
+        }
+
+        .card h3 {
+            color: #7dd3fc;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #aab6c5;
+            font-size: 14px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #111827;
+            color: #94a3b8;
+        }
+
+        @media (max-width: 650px) {
+            header {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            nav a {
+                margin: 0 6px;
+                font-size: 12px;
+            }
+
+            section {
+                padding: 55px 7%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Rishik.dev</div>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <p class="tag">BTECH CSE | CYBERSECURITY</p>
+    <h1>Hello, I'm <span>Rishik Singh</span></h1>
+    <h3>Student Developer | Aspiring Cloud Security Engineer</h3>
+    <p>
+        I am a Computer Science student at KR Mangalam University,
+        learning programming, web development, Linux and cybersecurity.
+        I enjoy building practical projects and exploring cloud security.
+    </p>
+    <div>
+        <a class="btn" href="#projects">View My Projects</a>
+        <a class="btn secondary" href="Portfolio/resume.pdf" download>Download Resume</a>
+    </div>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p class="muted">
+        I am pursuing BTech in Computer Science and Engineering
+        with a specialization in Cybersecurity at KR Mangalam University
+        (2026–2030). I am developing my technical foundation through
+        hands-on work with Python, web technologies, Linux, Bash scripting
+        and APIs. My long-term interest is cloud security and DevSecOps.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="skills">
+        <div class="card">
+            <h3>Programming</h3>
+            <p>Python, JavaScript fundamentals</p>
+        </div>
+        <div class="card">
+            <h3>Web Development</h3>
+            <p>HTML, CSS, JavaScript basics</p>
+        </div>
+        <div class="card">
+            <h3>Tools</h3>
+            <p>Linux, Bash, Git, GitHub, VS Code</p>
+        </div>
+        <div class="card">
+            <h3>APIs and Data</h3>
+            <p>REST APIs, curl, JSON, jq</p>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+    <div class="projects">
+        <div class="card">
+            <h3>Developer Ecosystem Portfolio</h3>
+            <p>
+                Academic project documenting Linux commands,
+                system information, Bash automation and API integration.
+            </p>
+            <a class="btn" href="https://github.com/rishiksingh30/DeveloperPortfolio"
+               target="_blank" rel="noopener">View on GitHub</a>
+        </div>
+        <div class="card">
+            <h3>Career Roadmap</h3>
+            <p>
+                A learning roadmap covering programming, cloud computing,
+                cybersecurity and DevSecOps through 2030.
+            </p>
+            <a class="btn" href="Portfolio/roadmap.md">View Roadmap</a>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p class="muted">Email: 2601410031@krmu.edu.in</p>
+    <p class="muted">
+        GitHub:
+        <a href="https://github.com/rishiksingh30"
+           target="_blank" rel="noopener" style="color:#38bdf8;">
+           github.com/rishiksingh30
+        </a>
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 Rishik Singh | Built with HTML and CSS</p>
+</footer>
+
+</body>
+</html>
